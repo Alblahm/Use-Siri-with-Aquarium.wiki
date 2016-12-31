@@ -1,4 +1,4 @@
-# Hardware needed <a href="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/README.es.md"><img src="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/img/Flag_of_Spain.png" align="right" hspace="0" vspace="0" width="35px"></a> <a href="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/README.en.md"><img src="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/img/Flag_of_Union.png" align="right" hspace="0" vspace="0" width="35px"></a>
+# Hardware needed <a href="https://github.com/Alblahm/Voice-Controled-Acuarium/wiki/(es)-Requisitos-Hardware"><img src="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/img/Flag_of_Spain.png" align="right" hspace="0" vspace="0" width="35px"></a> <a href="https://github.com/Alblahm/Voice-Controled-Acuarium/wiki/(en)-Hardware-requirements"><img src="https://github.com/Alblahm/Voice-Controled-Acuarium/blob/master/img/Flag_of_Union.png" align="right" hspace="0" vspace="0" width="35px"></a>
 
 * Two led light stripes for the acuarium.
 * The water pupmp of the acuarium.
