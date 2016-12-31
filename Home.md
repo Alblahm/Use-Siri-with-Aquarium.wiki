@@ -1,3 +1,8 @@
+Pages
+=====
+* [Hardware required](https://github.com/Alblahm/avea_node/wiki/Hardware-requirements)
+
+
 Welcome to the Voice-Controled-Acuarium wiki!
 
   This section describes the basic elements you need to build a fully automated acuarium. With this one you can leave your 
