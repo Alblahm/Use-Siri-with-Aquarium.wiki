@@ -1,6 +1,6 @@
 Pages
 =====
-* [Hardware required](https://github.com/Alblahm/avea_node/wiki/Hardware-requirements)
+* [Hardware required](https://github.com/Alblahm/Voice-Controled-Acuarium/wiki/Hardware-requirements)
 
 
 Welcome to the Voice-Controled-Acuarium wiki!
