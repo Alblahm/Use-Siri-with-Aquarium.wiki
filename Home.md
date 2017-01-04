@@ -1,6 +1,6 @@
 English manual
 =====
-* [Hardware required](https://github.com/Alblahm/Voice-Controled-Acuarium/wiki/Hardware-requirements)
+* [Hardware required](https://github.com/Alblahm/Voice-Controled-Aquarium/wiki/(en)-Hardware-requirements)
 
 
 Welcome to the Voice-Controled-Acuarium wiki!
