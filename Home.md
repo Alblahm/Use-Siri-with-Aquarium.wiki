@@ -11,4 +11,4 @@ fishes for hollydays during 14 days, without any problem (depending on your fish
 
 Manual en castellano
 =====
-* [Hardware required](https://github.com/Alblahm/Voice-Controled-Acuarium/wiki/Hardware-requirements)
+* [Hardware necesario](https://github.com/Alblahm/Voice-Controled-Aquarium/wiki/(es)-Requisitos-Hardware)
