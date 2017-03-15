@@ -12,6 +12,6 @@ Manual en castellano
 =====
 * [Hardware necesario](https://github.com/Alblahm/Voice-Controled-Aquarium/wiki/(es)-Requisitos-Hardware)
 
-Bienbenido a la wiki de tu acuario controlado por voz!
+Bienvenido a la wiki de tu acuario controlado por voz!
 
-  Esta sección describe los componentes básicos que necesitas para automatizar tu acuario. De este modo podrás dejar tu acuario durante 14 días sin preocuparte por el.
+  Esta sección describe los componentes básicos que necesitas para automatizar tu acuario. De este modo podrás dejar tu acuario solo durante 14 días sin preocuparte por él.
